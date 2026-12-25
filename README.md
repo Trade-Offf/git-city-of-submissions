@@ -2,12 +2,14 @@
 
 把一年的 Git 提交盖成一座城：一个仓库是一栋楼，一次提交是一扇窗。
 
+**在线打开：<https://trade-offf.github.io/git-city-of-submissions/>**
+
 ![提交之城](preview/desktop.png)
 
 ## 做一座自己的
 
-1. 下载 `index.html`，用浏览器打开。页面里是示例数据。
-2. 滚到最后，点“复制提示词”，发给 Cursor、Claude Code 或 Codex。
+1. 打开[在线页面](https://trade-offf.github.io/git-city-of-submissions/)，或下载 `index.html` 用浏览器打开。页面里是示例数据。
+2. 滚到最后，点“复制提示词”，只想统计某个 Git 域名就先填上，发给 Cursor、Claude Code 或 Codex。
 3. 它会在你电脑上统计提交，生成 `git-annual-年份.html`。
 
 也可以直接运行脚本，需要 Node 18 或以上：
@@ -46,4 +48,8 @@ npm run build
 
 源码在 `src/`，构建后得到单个 `index.html`，可离线打开。
 
-使用了 [three.js](https://threejs.org)、[GSAP](https://gsap.com) 和[站酷庆科黄油体](https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou)，各自遵循其许可证。
+## 许可证
+
+本项目代码使用 [MIT](LICENSE) 许可证。
+
+第三方内容不在 MIT 范围内：[three.js](https://threejs.org)、[GSAP](https://gsap.com) 和[站酷庆科黄油体](https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou)，各自遵循其原有许可证。

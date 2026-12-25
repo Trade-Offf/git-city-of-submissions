@@ -1,1 +1,1 @@
-{"name":"commit-city","private":true,"type":"module","scripts":{"build":"node build.mjs"},"devDependencies":{"@fontsource/zcool-qingke-huangyou":"^5","esbuild":"^0.25","gsap":"^3","three":"^0.180"}}
+{"name":"commit-city","private":true,"license":"MIT","type":"module","scripts":{"build":"node build.mjs"},"devDependencies":{"@fontsource/zcool-qingke-huangyou":"^5","esbuild":"^0.25","gsap":"^3","three":"^0.180"}}
